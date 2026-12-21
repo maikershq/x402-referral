@@ -1,3 +1,4 @@
+import path from 'path'
 import type { NextConfig } from 'next'
 
 const nextConfig: NextConfig = {
@@ -10,7 +11,7 @@ const nextConfig: NextConfig = {
     ],
   },
   turbopack: {
-    root: '..',
+    root: path.resolve(__dirname, '..'),
   },
   serverExternalPackages: ['knex', 'better-sqlite3', 'pg'],
   webpack: (config, { isServer }) => {
