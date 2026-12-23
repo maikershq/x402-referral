@@ -5,6 +5,9 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
+  axios@>=1.7.6 <1.21.0: 1.21.0
+  hono@<4.13.26: 4.13.28
+  es-toolkit@<1.53.1: 1.53.1
   shell-quote@<1.11.0: 1.11.0
   follow-redirects@<1.16.2: 1.16.2
   stream-json@<3.7.0: 3.7.0
@@ -3792,8 +3795,8 @@ packages:
     resolution: {integrity: sha512-w+5mJ3GuFL+NjVtJlvydShqE1eN3h3PbI7/5LAsYJP/2qtuMXjfL2LpHSRqo4b4eSF5K/DH1JXKUAHSB2UW50g==}
     engines: {node: '>= 0.4'}
 
-  es-toolkit@1.33.0:
-    resolution: {integrity: sha512-X13Q/ZSc+vsO1q600bvNK4bxgXMkHcf//RxCmYDaRY5DAcT+eoXjY5hoAPGMdRnWQjvyLEcyauG3b6hz76LNqg==}
+  es-toolkit@1.53.1:
+    resolution: {integrity: sha512-VhMc6IXmexu8iYFfL2aaAww6IvJTdHlqBLruLoEUs33YD4IcP5DdZcLOybMsMmmLsiy1c8PsiLsrM0DdIuuRUA==}
 
   es6-promise@4.2.8:
     resolution: {integrity: sha512-HJDGx5daxeIvxdBxvG2cb9g4tEvwIk3i8+nhX0yGrYmZUzbkdg8QbDevheDB8gd0//uPj4c1EQua8Q+MViT0/w==}
@@ -10931,7 +10934,7 @@ snapshots:
       '@walletconnect/types': 2.19.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))
       '@walletconnect/utils': 2.19.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
       '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.33.0
+      es-toolkit: 1.53.1
       events: 3.3.0
       uint8arrays: 3.1.0
     transitivePeerDependencies:
@@ -10975,7 +10978,7 @@ snapshots:
       '@walletconnect/types': 2.21.0(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))
       '@walletconnect/utils': 2.21.0(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
       '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.33.0
+      es-toolkit: 1.53.1
       events: 3.3.0
       uint8arrays: 3.1.0
     transitivePeerDependencies:
@@ -11019,7 +11022,7 @@ snapshots:
       '@walletconnect/types': 2.21.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))
       '@walletconnect/utils': 2.21.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
       '@walletconnect/window-getters': 1.0.1
-      es-toolkit: 1.33.0
+      es-toolkit: 1.53.1
       events: 3.3.0
       uint8arrays: 3.1.0
     transitivePeerDependencies:
@@ -11539,7 +11542,7 @@ snapshots:
       '@walletconnect/sign-client': 2.19.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
       '@walletconnect/types': 2.19.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))
       '@walletconnect/utils': 2.19.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
-      es-toolkit: 1.33.0
+      es-toolkit: 1.53.1
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -11579,7 +11582,7 @@ snapshots:
       '@walletconnect/sign-client': 2.21.0(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
       '@walletconnect/types': 2.21.0(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))
       '@walletconnect/utils': 2.21.0(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
-      es-toolkit: 1.33.0
+      es-toolkit: 1.53.1
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -11619,7 +11622,7 @@ snapshots:
       '@walletconnect/sign-client': 2.21.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
       '@walletconnect/types': 2.21.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))
       '@walletconnect/utils': 2.21.1(@azure/identity@4.14.1(supports-color@8.1.1))(@react-native-async-storage/async-storage@1.24.0(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)))(bufferutil@4.0.9)(typescript@5.9.3)(utf-8-validate@5.0.10)(zod@4.6.6)
-      es-toolkit: 1.33.0
+      es-toolkit: 1.53.1
       events: 3.3.0
     transitivePeerDependencies:
       - '@azure/app-configuration'
@@ -12942,7 +12945,7 @@ snapshots:
       is-date-object: 1.1.0
       is-symbol: 1.1.1
 
-  es-toolkit@1.33.0: {}
+  es-toolkit@1.53.1: {}
 
   es6-promise@4.2.8: {}
 

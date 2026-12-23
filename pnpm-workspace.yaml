@@ -3,6 +3,9 @@ packages:
   - 'packages/*'
 
 overrides:
+  'axios@>=1.7.6 <1.21.0': '1.21.0'
+  'hono@<4.13.26': '4.13.28'
+  'es-toolkit@<1.53.1': '1.53.1'
   'shell-quote@<1.11.0': '1.11.0'
   'follow-redirects@<1.16.2': '1.16.2'
   'stream-json@<3.7.0': '3.7.0'
