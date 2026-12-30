@@ -5,7 +5,6 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  ua-parser-js@<2.0.11: 2.0.11
   es-toolkit@<1.53.1: 1.53.1
   shell-quote@<1.11.0: 1.11.0
   follow-redirects@<1.16.2: 1.16.2
@@ -47,7 +46,7 @@ overrides:
   browserslist@>=4.0.0 <5.0.0: 4.28.7
   socket.io-parser@>=4.0.0 <5.0.0: 4.2.7
   postcss@>=8.0.0 <9.0.0: 8.5.23
-  ua-parser-js@>=2.0.0 <3.0.0: 2.0.10
+  ua-parser-js@>=2.0.0 <3.0.0: 2.0.11
   form-data@>=4.0.0 <5.0.0: 4.0.6
   '@babel/core@>=7.0.0 <8.0.0': 7.29.6
   uuid@>=8.0.0 <9.0.0: 11.1.1
@@ -6391,8 +6390,8 @@ packages:
   ua-is-frozen@0.1.2:
     resolution: {integrity: sha512-RwKDW2p3iyWn4UbaxpP2+VxwqXh0jpvdxsYpZ5j/MLLiQOfbsV5shpgQiw93+KMYQPcteeMQ289MaAFzs3G9pw==}
 
-  ua-parser-js@2.0.10:
-    resolution: {integrity: sha512-t+3Ktbq0Ies2vaSezfOaWiolH4OigQIO1dk+1xDpOydB1COVPocVYOrEV5rqZ0kFY9XYG1v9LutCyMgYBpABcw==}
+  ua-parser-js@2.0.11:
+    resolution: {integrity: sha512-psggL9R6FzKvSinyTHEMZZWqFFqmcEidWD38AJm6/Axk0TUyrIyeK/MKUhZCf/2xCVRqAgr1fBNspE1bxmUTyg==}
     hasBin: true
 
   ufo@1.6.1:
@@ -10424,7 +10423,7 @@ snapshots:
   '@trezor/env-utils@1.4.3(react-native@0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10))(tslib@2.8.1)':
     dependencies:
       tslib: 2.8.1
-      ua-parser-js: 2.0.10
+      ua-parser-js: 2.0.11
     optionalDependencies:
       react-native: 0.82.1(@babel/core@7.29.6(supports-color@8.1.1))(@types/react@19.2.2)(bufferutil@4.0.9)(react@19.2.0)(supports-color@8.1.1)(utf-8-validate@5.0.10)
 
@@ -16008,7 +16007,7 @@ snapshots:
 
   ua-is-frozen@0.1.2: {}
 
-  ua-parser-js@2.0.10:
+  ua-parser-js@2.0.11:
     dependencies:
       detect-europe-js: 0.1.2
       is-standalone-pwa: 0.1.1
