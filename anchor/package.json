@@ -31,6 +31,7 @@
     "bn.js": "5.2.3",
     "**/mocha/minimatch": "4.2.5",
     "**/mocha/diff": "5.2.2",
-    "**/ts-node/diff": "3.5.1"
+    "**/ts-node/diff": "3.5.1",
+    "minimatch": "11.0.31"
   }
 }
